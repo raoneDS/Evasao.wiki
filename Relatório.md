@@ -1,9 +1,9 @@
-RELATÓRIO ENGENHARIA DE SOFTWARE
+# RELATÓRIO ENGENHARIA DE SOFTWARE
 
-1.0 - Gestão de requisitos
+1. Gestão de requisitos
 O propósito do processo Gerência de Requisitos é gerenciar os requisitos do produto e dos componentes do produto do projeto e identificar inconsistências entre os requisitos, os planos do projeto e os produtos de trabalho do projeto.
 
-1.1 - Apresentação da necessidade do projeto
+1.1 Apresentação da necessidade do projeto
 Este projeto surgiu para auxiliar o setor pedagógico do IFES – Campus Serra no mapeamento de todos os alunos do campus, pois através deste mapeamento o setor consegue fazer análises de quais alunos precisam de uma maior atenção na vida acadêmica, fazendo com que os fatores sociais sejam destacados e diminuídos através deste acompanhamento.
 
 1.2– Especificação dos requisitos
@@ -19,8 +19,7 @@ Abaixo é apresentada a matriz de rastreabilidade dos requisitos do projeto, ond
 
 
 1.4	– Diagrama de classes do domínio
- 
-![](http://ap.imagensbrasil.org/image/pnhi6n)
+ http://ap.imagensbrasil.org/image/pnhi6no.jpg)
 
 
 2.0	– Projeto Detalhado
@@ -30,7 +29,7 @@ Abaixo o diagrama de classes que exemplifica a implementa
 
 2.1	– Diagrama de Classes do Projeto
 
-![](http://ap.imagensbrasil.org/image/pnhJz5)
+![](http://ap.imagensbrasil.org/images/ClassDiagramEvasao.jpg)
 
 2.2	– Descrição da arquitetura de software
 Por se tratar de um sistema que sempre irá responder as requisições dos usuários, por ter a característica de não ter muitos acessos simultâneos e por ter o ideal de retirar totalmente a camada de negocio do lado do cliente, a arquitetura escolhida, foi arquitetura em camadas.
